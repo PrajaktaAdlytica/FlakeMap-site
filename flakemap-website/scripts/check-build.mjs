@@ -13,7 +13,7 @@ const html = (await files("dist")).filter((f) => f.endsWith(".html"));
 const missing = [];
 for (const file of html) {
   const text = await readFile(file, "utf8");
-  assert.ok(text.includes("<h1>"), `Missing h1: ${file}`);
+  assert.match(text, /<h1(?:\s[^>]*)?>/i, `Missing h1: ${file}`);
   assert.ok(!text.includes("Lovable"), `Template branding: ${file}`);
   for (const [, url] of text.matchAll(/(?:src|href)="(\/[^"]*)"/g)) {
     if (url === "/") continue;

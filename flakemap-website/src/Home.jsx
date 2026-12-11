@@ -1,3 +1,4 @@
+import { StartupTeam } from "./StartupTeam";
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { modules } from "./data";
@@ -507,6 +508,7 @@ export default function Home({ onReplayIntro }) {
           />
         </div>
       </section>
+      <StartupTeam />
       <FinalCTA />
     </>
   );

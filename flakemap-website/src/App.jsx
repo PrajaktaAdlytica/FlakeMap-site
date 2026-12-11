@@ -1,3 +1,4 @@
+import { StartupTeam } from "./StartupTeam";
 import React, {
   useCallback,
   useEffect,
@@ -261,6 +262,7 @@ function Footer({ motion, setMotion }) {
             </address>
             {[
               ["/company", "About FlakeMap"],
+              ["/team", "Team"],
               ["/pricing", "Pricing hypotheses"],
               ["/resources", "Resources"],
               ["/contact", "Contact preview"],
@@ -547,6 +549,7 @@ const titles = {
   "/demo": "Synthetic replay workspace",
   "/sign-in": "Sign in preview",
   "/company": "About FlakeMap",
+  "/team": "Team",
   "/trust": "Trust & scope",
   "/resources": "Reliability resources",
   "/legal/privacy": "Privacy & preview scope",
@@ -662,6 +665,7 @@ export default function App() {
           <Route path="/sign-in" element={<SignIn />} />
           <Route path="/demo" element={<Demo />} />
           <Route path="/company" element={<Company />} />
+          <Route path="/team" element={<StartupTeam full />} />
           <Route path="/trust" element={<Trust />} />
           <Route path="/resources" element={<Resources />} />
           <Route path="/resources/:slug" element={<Article />} />

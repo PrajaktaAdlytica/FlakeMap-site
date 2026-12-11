@@ -1,3 +1,4 @@
+import { StartupTeam } from "./StartupTeam";
 import React, { useState, useRef } from "react";
 import { Link, useParams } from "react-router-dom";
 import HeroVisual from "./HeroVisual";
@@ -1055,6 +1056,7 @@ export function Company() {
           </div>
         </div>
       </section>
+      <StartupTeam />
       <FinalCTA />
     </>
   );
